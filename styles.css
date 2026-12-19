@@ -480,7 +480,12 @@ a { color: var(--tide); text-underline-offset: 0.18em; }
   .places { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 760px) {
-  .places { grid-template-columns: 1fr; max-width: 34rem; margin-inline: auto; }
+  .places { grid-template-columns: 1fr; max-width: 34rem; margin-inline: auto; gap: 1.5rem; }
+  .place__top { height: 7.5rem; }
+  .place__top svg { width: 3.25rem; height: 3.25rem; }
+  .place__body { padding: 1.75rem 1.5rem; }
+  .place h3 { font-size: var(--step-2); }
+  .place__info { font-size: 0.97rem; }
 }
 
 /* Conteúdos: perguntas */
